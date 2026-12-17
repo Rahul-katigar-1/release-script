@@ -1,2 +1,1 @@
-injistackdev/mimoto:develop develop
-injistackdev/inji-web:develop develop
+injistackdev2/inji-certify-with-plugins:develop develop
